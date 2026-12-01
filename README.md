@@ -1,37 +1,40 @@
-# Build an MLP in JAX from Scratch
+<div align="center">
+  <img src="profile/hero.svg" alt="A six-stage JAX training path, from random key to parameter update" width="100%" />
+</div>
 
-Implement a multi-layer perceptron end-to-end in JAX, from PRNG key handling and parameter initialization to forward passes, loss, autodiff, and SGD training. By the end you'll have a fully working classifier trained with jax.grad and pure functional updates.
+# A multilayer perceptron, made of first principles
 
-## How to run
+A compact implementation of a complete classifier in JAX. Follow the computation from explicit PRNG-key handling and parameter initialization through forward propagation, loss, autodiff, SGD, and prediction.
+
+The guided scaffold is split into **21 small steps**. Each step exposes a piece of the training loop so the full model stays understandable.
+
+## The path
+
+`PRNG key → parameters → forward pass → cross-entropy → gradients → SGD update`
+
+## What is implemented
+
+- Explicit key splitting and reproducible synthetic data generation
+- One-hot labels and functional parameter initialization
+- Linear layers, ReLU, softmax, and log-softmax
+- Cross-entropy, accuracy, and loss as a function of parameters
+- Gradients with `jax.grad`, pure functional SGD updates, and a training loop
+- Class prediction from the trained network
+
+## Run
+
+Install JAX for your platform using the [official installation guide](https://docs.jax.dev/en/latest/installation.html), then run:
 
 ```bash
 python scaffold.py
 ```
 
-## Steps
+## Implementation map
 
-- [x] **1.** make_prng_key
-- [x] **2.** split_prng_key
-- [x] **3.** sample_normal_matrix
-- [x] **4.** sample_input_features
-- [x] **5.** assign_class_labels
-- [x] **6.** one_hot_encode_labels
-- [x] **7.** init_linear_layer
-- [x] **8.** init_mlp_params
-- [x] **9.** linear_forward
-- [x] **10.** relu_activation
-- [x] **11.** softmax_probabilities
-- [x] **12.** mlp_forward
-- [x] **13.** log_softmax_logits
-- [x] **14.** cross_entropy_loss
-- [x] **15.** classification_accuracy
-- [x] **16.** loss_fn_of_params
-- [x] **17.** compute_param_grads
-- [x] **18.** sgd_update_params
-- [x] **19.** training_step
-- [x] **20.** train_mlp
-- [x] **21.** predict_classes
+- `scaffold.py` — the 21-function learning path
+- `model.py` — assembled MLP implementation
+- `docs/` — supporting notes
 
----
+The steps cover random-key operations, data preparation, parameter initialization, forward operations, loss, gradients, updates, training, and inference.
 
-Built on Deep-ML.
+Built on exercises from [Deep-ML](https://www.deep-ml.com/).
