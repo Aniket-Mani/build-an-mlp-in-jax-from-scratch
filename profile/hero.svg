@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360" role="img" aria-labelledby="title desc">
+  <title id="title">A multilayer perceptron, from first principles</title>
+  <desc id="desc">A six-stage machine learning path: random key, parameters, forward pass, loss, gradients, and update.</desc>
+  <defs>
+    <linearGradient id="path" x1="0" x2="1">
+      <stop stop-color="#ff784f"/><stop offset=".47" stop-color="#ffb45e"/><stop offset=".75" stop-color="#9473ff"/><stop offset="1" stop-color="#65bbff"/>
+    </linearGradient>
+    <radialGradient id="haze"><stop stop-color="#8059ff" stop-opacity=".16"/><stop offset="1" stop-color="#8059ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1440" height="360" fill="#0c1019"/>
+  <circle cx="1120" cy="110" r="420" fill="url(#haze)"/>
+  <path d="M48 72H1392M48 310H1392" stroke="#f0efff" stroke-opacity=".12"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#a4acc1" font-size="13" letter-spacing="2">
+    <text x="54" y="48">LAB NOTE / 001</text>
+    <text x="1386" y="48" text-anchor="end">JAX · FUNCTIONAL ML</text>
+  </g>
+  <text x="54" y="150" font-family="ui-sans-serif, system-ui, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.8" fill="#f4f2ff">A network, line by line.</text>
+  <text x="57" y="190" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" fill="#aab2c5">From random keys to gradients — every step stays visible.</text>
+  <path d="M94 250H1346" stroke="#2a3143" stroke-width="3"/>
+  <path d="M94 250H1346" stroke="url(#path)" stroke-opacity=".62" stroke-width="2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.3">
+    <g fill="#e9e8fa">
+      <text x="145" y="229" text-anchor="middle">KEY</text><text x="365" y="229" text-anchor="middle">PARAMS</text>
+      <text x="585" y="229" text-anchor="middle">FORWARD</text><text x="805" y="229" text-anchor="middle">LOSS</text>
+      <text x="1025" y="229" text-anchor="middle">GRAD</text><text x="1245" y="229" text-anchor="middle">UPDATE</text>
+    </g>
+    <g fill="#808ba5">
+      <text x="145" y="293" text-anchor="middle">SPLIT RNG</text><text x="365" y="293" text-anchor="middle">INITIALIZE</text>
+      <text x="585" y="293" text-anchor="middle">PREDICT</text><text x="805" y="293" text-anchor="middle">MEASURE</text>
+      <text x="1025" y="293" text-anchor="middle">DIFFERENTIATE</text><text x="1245" y="293" text-anchor="middle">TRAIN</text>
+    </g>
+  </g>
+  <g fill="#0c1019" stroke="url(#path)" stroke-width="2.5">
+    <circle cx="145" cy="250" r="9"/><circle cx="365" cy="250" r="9"/><circle cx="585" cy="250" r="9"/>
+    <circle cx="805" cy="250" r="9"/><circle cx="1025" cy="250" r="9"/><circle cx="1245" cy="250" r="9"/>
+  </g>
+  <circle cy="250" r="4" fill="#fff1da"><animate attributeName="cx" values="94;1346;94" dur="6s" repeatCount="indefinite"/></circle>
+</svg>
